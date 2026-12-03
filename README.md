@@ -105,36 +105,8 @@ FloodMind/
 
 ---
 
-## Uploading to GitHub
 
-1. Initialize Git (if not already initialized) and commit all project files:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial FloodMind Streamlit application"
-   ```
-2. Create a new repository on GitHub (e.g., `FloodMind`).
-3. Push your local repository:
-   ```bash
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/FloodMind.git
-   git push -u origin main
-   ```
 
----
-
-## Deploying to Streamlit Community Cloud
-
-1. Push your `FloodMind` repository to GitHub with `app.py` and `requirements.txt` in the root directory.
-2. Sign in to [Streamlit Community Cloud](https://share.streamlit.io/) with your GitHub account.
-3. Click **New app**.
-4. Select:
-   - **Repository:** `<your-username>/FloodMind`
-   - **Branch:** `main`
-   - **Main file path:** `app.py`
-5. Click **Deploy!** (No secrets or API keys are required.)
-
----
 
 ## Known Limitations & Safety Disclaimers
 
