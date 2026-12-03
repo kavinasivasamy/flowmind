@@ -1,4 +1,4 @@
-# FloodMind — Hyperlocal Flood Prediction & AI-Powered Disaster Intelligence System
+# FloodMind(flow Mind) — Hyperlocal Flood Prediction & AI-Powered Disaster Intelligence System
 
 FloodMind is a complete, Streamlit Community Cloud–ready disaster intelligence dashboard built in Python. It combines transparent local flood-risk scoring, live Open-Meteo weather integration (with offline sample fallback), interactive Folium hazard mapping, corridor safety screening, OpenCV/NumPy satellite & aerial water-region analysis, threshold-based early warnings, community incident reporting, and emergency management workflows — **with zero external AI API keys required**.
 
